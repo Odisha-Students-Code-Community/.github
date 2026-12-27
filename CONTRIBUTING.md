@@ -66,7 +66,7 @@ Member repository creation is disabled to keep the organization tidy. To pitch a
 
 If this is your first open-source contribution, start with:
 
-- **[Odisha-Students-Code-Community.github.io](https://github.com/Odisha-Students-Code-Community/Odisha-Students-Code-Community.github.io)** — pure HTML/CSS/JS, great for first PRs
+- **[Odisha-Students-Code-Community.github.io](https://github.com/Odisha-Students-Code-Community/Odisha-Students-Code-Community.github.io)** — Vite + React + TypeScript website, great for first PRs
 - Fixing typos, broken links, or unclear setup steps in any repository
 - Adding accessibility improvements, responsiveness fixes, or missing labels
 
@@ -77,7 +77,7 @@ If this is your first open-source contribution, start with:
 - **Official Website:** [odisha-students-code-community.github.io](https://odisha-students-code-community.github.io/)
 - **Join via Connect Bot:** [Odisha-Students-Code-Community/Connect](https://github.com/Odisha-Students-Code-Community/Connect)
 - **All Repositories:** [github.com/orgs/Odisha-Students-Code-Community/repositories](https://github.com/orgs/Odisha-Students-Code-Community/repositories)
-- **Support Guide:** [SUPPORT.md](SUPPORT.md)
+- **Support Guide:** [SUPPORT.md](https://github.com/Odisha-Students-Code-Community/.github/blob/main/SUPPORT.md)
 - **Security Reports:** [oscc.community@gmail.com](mailto:oscc.community@gmail.com) (see [SECURITY.md](SECURITY.md))
 
 ---

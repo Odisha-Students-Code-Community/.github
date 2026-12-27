@@ -4,7 +4,7 @@
 
 [![Security Policy](https://img.shields.io/badge/Security_Policy-Active-brightgreen?style=for-the-badge)](https://github.com/Odisha-Students-Code-Community/.github/blob/main/SECURITY.md)
 [![Responsible Disclosure](https://img.shields.io/badge/Responsible_Disclosure-Private-blue?style=for-the-badge)](mailto:oscc.community@gmail.com)
-[![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
+[![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](https://github.com/Odisha-Students-Code-Community/.github/blob/main/LICENSE)
 
 </div>
 
@@ -57,7 +57,7 @@ Instead, report it privately using either option below:
 
 ## Non-Security Questions
 
-For general questions, setup help, or bug reports that are **not** security vulnerabilities, see our [Support Guide](SUPPORT.md) or open an issue in the relevant repository.
+For general questions, setup help, or bug reports that are **not** security vulnerabilities, see our [Support Guide](https://github.com/Odisha-Students-Code-Community/.github/blob/main/SUPPORT.md) or open an issue in the relevant repository.
 
 ---
 

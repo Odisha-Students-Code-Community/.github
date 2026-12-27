@@ -1,8 +1,6 @@
 <div align="center">
 
-<a href="https://odisha-students-code-community.github.io/">
-  <img src="https://raw.githubusercontent.com/Odisha-Students-Code-Community/.github/main/assets/icons/Full-Logo.png" alt="Odisha Students Code Community (OSCC)" width="620" />
-</a>
+![Odisha Students Code Community](./banner.svg)
 
 <br/>
 
@@ -13,11 +11,17 @@
 
 <br/>
 
-[About](#about-oscc) • [How We Build](#how-we-build) • [Repositories](#open-source-catalog) • [How to Join](#how-to-join--contribute) • [Teams](#team-structure) • [Contributing & Security](#contributing--security)
+[About](#about-oscc) • [Principles](#how-we-build) • [Repositories](#open-source-catalog) • [How to Join](#how-to-join--contribute) • [Teams](#team-structure) • [Contributing & Security](#contributing--security)
+
+<br/>
+
+![OSCC Metrics](./bento-metrics.svg)
 
 </div>
 
----
+<br/>
+
+![Divider](./divider-pulse.svg)
 
 ## About OSCC
 
@@ -31,13 +35,21 @@ We intentionally maintain **multiple open, unfinished repositories** alongside a
 
 ## How We Build
 
+<div align="center">
+
+![OSCC Principles](./values-card.svg)
+
+</div>
+
 Every repository in `Odisha-Students-Code-Community` follows the same beginner-friendly baseline:
 
 1. **Open & Unfinished by Design** — Public repos are labeled by maturity; work-in-progress prototypes and starter issues are always welcome.
 2. **Safe Contribution Flow** — Default member access is `read`, `main` is branch-protected, and all changes land through pull requests and peer review.
 3. **Structured Governance** — New repositories are proposed through issues so the org stays organized and every project has a clear starting point for contributors.
 
----
+<br/>
+
+![Divider](./divider-pulse.svg)
 
 ## Open-Source Catalog
 
@@ -103,12 +115,10 @@ Then open a Pull Request and complete the beginner-friendly checklist!
 - **Support:** Check [`SUPPORT.md`](https://github.com/Odisha-Students-Code-Community/.github/blob/main/SUPPORT.md) if you're stuck or need help getting started.
 - **Security Disclosures:** Please **do not** open public issues for vulnerabilities. Report them privately to [oscc.community@gmail.com](mailto:oscc.community@gmail.com) per [`SECURITY.md`](https://github.com/Odisha-Students-Code-Community/.github/blob/main/SECURITY.md).
 
----
+<br/>
 
 <div align="center">
 
-**Built with ❤️ by student developers across Odisha, India.**
-
-© 2026 Odisha Students Code Community (OSCC)
+![OSCC Footer](./footer-banner.svg)
 
 </div>

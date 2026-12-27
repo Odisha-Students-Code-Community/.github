@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="124" viewBox="0 0 900 124" fill="none">
+  <style>
+    @keyframes rimGlint {
+      0% { stroke-dashoffset: 0; }
+      100% { stroke-dashoffset: -660; }
+    }
+    @keyframes barBreathe {
+      0%, 100% { opacity: 0.72; }
+      50% { opacity: 1; }
+    }
+    .glint { stroke-dasharray: 90 570; animation: rimGlint 5.8s linear infinite; }
+    .bar { animation: barBreathe 3.2s ease-in-out infinite; }
+  </style>
+  <defs>
+    <linearGradient id="glintGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="50%" stop-color="#E52E2E"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Tile 1: Cost -->
+  <g transform="translate(0, 4)">
+    <rect width="213" height="116" rx="14" fill="#0B0D10" stroke="rgba(255,255,255,0.16)" stroke-width="1.1"/>
+    <rect x="1" y="1" width="211" height="114" rx="13" fill="rgba(18,21,26,0.82)"/>
+    <rect class="glint" x="1" y="1" width="211" height="114" rx="13" stroke="url(#glintGrad)" stroke-width="1.2"/>
+    <text x="20" y="28" fill="rgba(255,255,255,0.52)" font-family="'SF Mono', ui-monospace, monospace" font-size="10" font-weight="700" letter-spacing="1">MEMBERSHIP</text>
+    <text x="20" y="64" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="24" font-weight="800">100% Free</text>
+    <text x="20" y="84" fill="#FCA5A5" font-family="'SF Mono', ui-monospace, monospace" font-size="10.5">Student-Driven Org</text>
+    <rect x="20" y="96" width="173" height="4" rx="2" fill="rgba(255,255,255,0.08)"/>
+    <rect class="bar" x="20" y="96" width="173" height="4" rx="2" fill="#E52E2E"/>
+  </g>
+
+  <!-- Tile 2: Repo Model -->
+  <g transform="translate(229, 4)">
+    <rect width="213" height="116" rx="14" fill="#0B0D10" stroke="rgba(255,255,255,0.16)" stroke-width="1.1"/>
+    <rect x="1" y="1" width="211" height="114" rx="13" fill="rgba(18,21,26,0.82)"/>
+    <rect class="glint" x="1" y="1" width="211" height="114" rx="13" stroke="url(#glintGrad)" stroke-width="1.2"/>
+    <text x="20" y="28" fill="rgba(255,255,255,0.52)" font-family="'SF Mono', ui-monospace, monospace" font-size="10" font-weight="700" letter-spacing="1">REPOSITORIES</text>
+    <text x="20" y="64" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="23" font-weight="800">Open Builds</text>
+    <text x="20" y="84" fill="#FDE68A" font-family="'SF Mono', ui-monospace, monospace" font-size="10.5">Unfinished by Design</text>
+    <rect x="20" y="96" width="173" height="4" rx="2" fill="rgba(255,255,255,0.08)"/>
+    <rect class="bar" x="20" y="96" width="150" height="4" rx="2" fill="#F59E0B"/>
+  </g>
+
+  <!-- Tile 3: Governance -->
+  <g transform="translate(458, 4)">
+    <rect width="213" height="116" rx="14" fill="#0B0D10" stroke="rgba(255,255,255,0.16)" stroke-width="1.1"/>
+    <rect x="1" y="1" width="211" height="114" rx="13" fill="rgba(18,21,26,0.82)"/>
+    <rect class="glint" x="1" y="1" width="211" height="114" rx="13" stroke="url(#glintGrad)" stroke-width="1.2"/>
+    <text x="20" y="28" fill="rgba(255,255,255,0.52)" font-family="'SF Mono', ui-monospace, monospace" font-size="10" font-weight="700" letter-spacing="1">BASE ACCESS</text>
+    <text x="20" y="64" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="24" font-weight="800">Read + PR</text>
+    <text x="20" y="84" fill="rgba(255,255,255,0.74)" font-family="'SF Mono', ui-monospace, monospace" font-size="10.5">Protected main Branch</text>
+    <rect x="20" y="96" width="173" height="4" rx="2" fill="rgba(255,255,255,0.08)"/>
+    <rect class="bar" x="20" y="96" width="144" height="4" rx="2" fill="#FFFFFF"/>
+  </g>
+
+  <!-- Tile 4: Teams -->
+  <g transform="translate(687, 4)">
+    <rect width="213" height="116" rx="14" fill="#0B0D10" stroke="rgba(255,255,255,0.16)" stroke-width="1.1"/>
+    <rect x="1" y="1" width="211" height="114" rx="13" fill="rgba(18,21,26,0.82)"/>
+    <rect class="glint" x="1" y="1" width="211" height="114" rx="13" stroke="url(#glintGrad)" stroke-width="1.2"/>
+    <text x="20" y="28" fill="rgba(255,255,255,0.52)" font-family="'SF Mono', ui-monospace, monospace" font-size="10" font-weight="700" letter-spacing="1">ORGANIZATION</text>
+    <text x="20" y="64" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="24" font-weight="800">4 Teams</text>
+    <text x="20" y="84" fill="#FCA5A5" font-family="'SF Mono', ui-monospace, monospace" font-size="10.5">Auto-Invite via Bot</text>
+    <rect x="20" y="96" width="173" height="4" rx="2" fill="rgba(255,255,255,0.08)"/>
+    <rect class="bar" x="20" y="96" width="156" height="4" rx="2" fill="#E52E2E"/>
+  </g>
+</svg>

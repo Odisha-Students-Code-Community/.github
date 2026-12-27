@@ -1,6 +1,6 @@
 <div align="center">
 
-![OSCC Visitors](https://count.getloli.com/@Odisha-Students-Code-Community?name=Odisha-Students-Code-Community&theme=moebooru&padding=7&offset=0&align=top&scale=1&pixelated=1&darkmode=auto)
+![OSCC Visitors](https://count.getloli.com/@Odisha-Students-Code-Community?name=Odisha-Students-Code-Community&theme=nixietube-1&padding=7&offset=0&align=top&scale=1&pixelated=0&darkmode=auto)
 
 <br/>
 

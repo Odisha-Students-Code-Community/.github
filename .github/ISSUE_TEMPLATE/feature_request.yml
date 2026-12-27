@@ -1,0 +1,44 @@
+name: Feature or Idea Request
+description: Suggest an improvement, new feature, or beginner-friendly task.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Got an idea to make this project better? Share it below — even small ideas are welcome!
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem does this solve?
+      description: Describe the gap or opportunity you noticed.
+      placeholder: Students currently have to ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: Explain how you imagine this working.
+      placeholder: Add a ...
+    validations:
+      required: true
+
+  - type: dropdown
+    id: good_first_issue
+    attributes:
+      label: Would this be a good first issue for beginners?
+      options:
+        - "Yes — great for first-time contributors"
+        - "Maybe — needs a little context"
+        - "No — more advanced"
+        - "Not sure"
+
+  - type: checkboxes
+    id: help
+    attributes:
+      label: Contribution interest
+      options:
+        - label: I would like to help work on this feature.

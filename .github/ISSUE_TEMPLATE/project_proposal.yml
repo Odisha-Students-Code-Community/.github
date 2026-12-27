@@ -1,0 +1,66 @@
+name: Propose a New Repo / Unfinished Project
+description: Pitch an open, work-in-progress project for OSCC students to build together.
+title: "[Project]: "
+labels: ["project-proposal"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        OSCC hosts open, unfinished repositories so students across Odisha can build real software in public.
+        Use this form to propose a new repo or bring an existing work-in-progress idea to the org!
+
+  - type: input
+    id: project_name
+    attributes:
+      label: Proposed repository name
+      description: Keep it short and kebab-case (e.g., `odisha-bus-tracker`).
+    validations:
+      required: true
+
+  - type: textarea
+    id: summary
+    attributes:
+      label: What is the project about?
+      description: Explain the goal in 2–4 sentences so any student can understand it.
+    validations:
+      required: true
+
+  - type: textarea
+    id: current_state
+    attributes:
+      label: Current status & what's unfinished
+      description: Is this a brand-new idea or an existing prototype? What parts need contributors first?
+      placeholder: |
+        - Status: Idea / Prototype
+        - First tasks needed: ...
+    validations:
+      required: true
+
+  - type: input
+    id: tech_stack
+    attributes:
+      label: Tech stack (or ideas)
+      placeholder: e.g., HTML/CSS/JS, Python, Flutter, Next.js, or Open to suggestions
+    validations:
+      required: true
+
+  - type: textarea
+    id: first_issues
+    attributes:
+      label: Starter tasks for contributors
+      description: List 2–3 small tasks beginners could pick up right away.
+      placeholder: |
+        1. ...
+        2. ...
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: commitment
+    attributes:
+      label: Proposal checklist
+      options:
+        - label: This project will be open-source and welcoming to student beginners.
+          required: true
+        - label: I am willing to help review early PRs or onboard contributors.
+          required: true

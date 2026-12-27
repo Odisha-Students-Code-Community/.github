@@ -1,59 +1,114 @@
 <div align="center">
 
 <a href="https://odisha-students-code-community.github.io/">
-  <img src="https://raw.githubusercontent.com/Odisha-Students-Code-Community/.github/main/assets/icons/Full-Logo.png" alt="Odisha Students Code Community (OSCC)" width="640" />
+  <img src="https://raw.githubusercontent.com/Odisha-Students-Code-Community/.github/main/assets/icons/Full-Logo.png" alt="Odisha Students Code Community (OSCC)" width="620" />
 </a>
 
-# Odisha Students Code Community (OSCC) ❤️
+<br/>
 
-> **Students in Odisha building software together — in public.**
+[![Website](https://img.shields.io/badge/Website-odisha--students--code--community.github.io-0B0D10?style=for-the-badge&logo=googlechrome&logoColor=white)](https://odisha-students-code-community.github.io/)
+[![GitHub](https://img.shields.io/badge/GitHub-Odisha--Students--Code--Community-0B0D10?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Odisha-Students-Code-Community)
+[![Join OSCC](https://img.shields.io/badge/Join_OSCC-Get_Invited-E52E2E?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Odisha-Students-Code-Community/Connect/issues/new?template=invitation.yml)
+[![Email](https://img.shields.io/badge/Email-oscc.community%40gmail.com-0B0D10?style=for-the-badge&logo=gmail&logoColor=E52E2E)](mailto:oscc.community@gmail.com)
 
-[![Join OSCC](https://img.shields.io/badge/Join%20OSCC-Get%20Invited-E52E2E?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Odisha-Students-Code-Community/Connect/issues/new?template=invitation.yml)
-[![Official Website](https://img.shields.io/badge/Website-OSCC%20Portal-101010?style=for-the-badge&logo=google-chrome&logoColor=white)](https://odisha-students-code-community.github.io/)
-[![WhatsApp Community](https://img.shields.io/badge/WhatsApp-Student%20Group-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://chat.whatsapp.com/invite/OSCC)
-[![Bluesky](https://img.shields.io/badge/Bluesky-@oscc.bsky.social-0285FF?style=for-the-badge&logo=bluesky&logoColor=white)](https://bsky.app/profile/oscc.bsky.social)
+<br/>
 
----
-
-### 👋 Welcome to the open-source hub of OSCC!
-
-**Odisha Students Code Community (OSCC)** is a student-driven, 100% free open-source technology movement connecting student developers, designers, and enthusiasts across colleges, polytechnics, and universities in Odisha, India.
-
-Our philosophy: **Students should not only learn about software development. They should actually build software together.**
+[About](#about-oscc) • [How We Build](#how-we-build) • [Repositories](#open-source-catalog) • [How to Join](#how-to-join--contribute) • [Teams](#team-structure) • [Contributing & Security](#contributing--security)
 
 </div>
 
 ---
 
-### 🚀 Key Repositories
+## About OSCC
 
-- 🌐 **[Odisha-Students-Code-Community.github.io](https://github.com/Odisha-Students-Code-Community/Odisha-Students-Code-Community.github.io)**: The official Industrial Brutalist website for OSCC. Pure HTML/CSS/JS without heavy frameworks. Open for students to make their first pull requests!
-- 🤝 **[Connect](https://github.com/Odisha-Students-Code-Community/Connect)**: Automated student onboarding bot. Raise an issue to automatically receive an invitation to join our GitHub organization!
-- 📜 **[.github](https://github.com/Odisha-Students-Code-Community/.github)**: Master organization profile, community health files, and governance guidelines.
+**Odisha Students Code Community (OSCC)** is a student-driven, 100% free open-source movement connecting developers, designers, and learners across colleges, polytechnics, and universities in Odisha, India.
 
----
+Our philosophy is simple: **students shouldn't only read about software development — they should build real software together in public.**
 
-### 🤝 How to Join OSCC
-
-1. Click the **[Join OSCC](https://github.com/Odisha-Students-Code-Community/Connect/issues/new?template=invitation.yml)** badge above to open an invitation request.
-2. Fill out the quick issue template (name, college, interests).
-3. Submit the issue. Our IssueOps bot will automatically invite you to the organization and close the issue.
-4. Check your email or notifications to accept the invitation!
-5. Remember to **switch your organization membership to Public** on the [People list](https://github.com/orgs/Odisha-Students-Code-Community/people) so the OSCC badge appears on your profile!
+We intentionally maintain **multiple open, unfinished repositories** alongside active tools so beginners and experienced students alike can jump into real, work-in-progress codebases, practice Git and code reviews, and ship verifiable proof of work.
 
 ---
 
-### 🌟 Core Community Values
+## How We Build
 
-- 🔨 **BUILD**: Learn by writing real code and shipping public projects.
-- 🤝 **CONTRIBUTE**: Give back to open-source software and build a verifiable portfolio.
-- 🌐 **COLLABORATE**: Break college silos and work with peers across all 30 districts of Odisha.
-- 💡 **LEARN**: Ask questions freely without gatekeeping or elitism.
-- 📢 **SHARE**: Distribute hackathon leads, opportunities, and technical knowledge.
-- 🚀 **GROW**: Turn student projects into public proof-of-work.
+Every repository in `Odisha-Students-Code-Community` follows the same beginner-friendly baseline:
+
+1. **Open & Unfinished by Design** — Public repos are labeled by maturity; work-in-progress prototypes and starter issues are always welcome.
+2. **Safe Contribution Flow** — Default member access is `read`, `main` is branch-protected, and all changes land through pull requests and peer review.
+3. **Structured Governance** — New repositories are proposed through issues so the org stays organized and every project has a clear starting point for contributors.
+
+---
+
+## Open-Source Catalog
+
+> **Note on Project Maturity:** Not every public repository is a finished release — OSCC hosts active builds, onboarding tooling, and open unfinished projects so students always have real software to improve.
+
+#### Community Platforms & Automation
+| Repository | Focus | Status | Stack |
+| :--- | :--- | :--- | :--- |
+| [Odisha-Students-Code-Community.github.io](https://github.com/Odisha-Students-Code-Community/Odisha-Students-Code-Community.github.io) | Official OSCC portal & beginner-friendly first-PR repository | `Active` | `HTML` · `CSS` · `JavaScript` |
+| [Connect](https://github.com/Odisha-Students-Code-Community/Connect) | IssueOps onboarding bot that automatically invites students to the GitHub org | `Active` | `GitHub Actions` · `YAML` |
+| [.github](https://github.com/Odisha-Students-Code-Community/.github) | Org profile, governance docs, security policy, and default issue/PR templates | `Active` | `Markdown` · `YAML` |
+
+#### Unfinished & Upcoming Student Builds
+Browse all live and work-in-progress repositories at **[github.com/orgs/Odisha-Students-Code-Community/repositories](https://github.com/orgs/Odisha-Students-Code-Community/repositories)**.
+
+Have an idea or prototype that needs contributors? Pitch it via our **[Project Proposal form](https://github.com/Odisha-Students-Code-Community/.github/issues/new?template=project_proposal.yml)**.
+
+<details>
+<summary><b>Quickstart: Make Your First Pull Request</b></summary>
+
+```bash
+# 1. Fork any open OSCC repository on GitHub, then clone your fork
+git clone https://github.com/<your-username>/<repo-name>.git
+cd <repo-name>
+
+# 2. Create a focused branch from main
+git checkout -b feat/your-change
+
+# 3. Commit using Conventional Commits and push
+git commit -m "feat: describe your change"
+git push origin feat/your-change
+```
+
+Then open a Pull Request and complete the beginner-friendly checklist!
+
+</details>
+
+---
+
+## How to Join & Contribute
+
+1. **Request an Invite** — Open the **[Join OSCC](https://github.com/Odisha-Students-Code-Community/Connect/issues/new?template=invitation.yml)** issue form. Our Connect bot sends your GitHub org invitation automatically.
+2. **Display Your Badge (Optional)** — Switch your membership from **Private** to **Public** on the [People page](https://github.com/orgs/Odisha-Students-Code-Community/people).
+3. **Pick a Task** — Look for open issues, `good first issue` labels, docs fixes, or unfinished features across any OSCC repository.
+4. **Ship & Learn** — Fork, branch from `main`, open a PR, and respond to constructive review feedback.
+
+---
+
+## Team Structure
+
+| Team | Focus |
+| :--- | :--- |
+| **`core-maintainers`** | Code review, `CODEOWNERS`, repository creation, governance, and security triage |
+| **`automation`** | GitHub Actions, IssueOps bots, and onboarding tools like `Connect` |
+| **`contributors`** | Student builders shipping features, fixes, documentation, and ideas across open repos |
+| **`campus-leads`** | College outreach, workshops, onboarding new students, and local coordination |
+
+---
+
+## Contributing & Security
+
+- **Contributions:** Read our [`CONTRIBUTING.md`](https://github.com/Odisha-Students-Code-Community/.github/blob/main/CONTRIBUTING.md) and [`CODE_OF_CONDUCT.md`](https://github.com/Odisha-Students-Code-Community/.github/blob/main/CODE_OF_CONDUCT.md).
+- **Support:** Check [`SUPPORT.md`](https://github.com/Odisha-Students-Code-Community/.github/blob/main/SUPPORT.md) if you're stuck or need help getting started.
+- **Security Disclosures:** Please **do not** open public issues for vulnerabilities. Report them privately to [oscc.community@gmail.com](mailto:oscc.community@gmail.com) per [`SECURITY.md`](https://github.com/Odisha-Students-Code-Community/.github/blob/main/SECURITY.md).
 
 ---
 
 <div align="center">
-  <sub>Built with ❤️ by student developers across Odisha, India.</sub>
+
+**Built with ❤️ by student developers across Odisha, India.**
+
+© 2026 Odisha Students Code Community (OSCC)
+
 </div>

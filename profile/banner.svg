@@ -1,144 +1,61 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="310" viewBox="0 0 900 310" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="210" viewBox="0 0 900 210" fill="none">
   <style>
-    @keyframes rimTravel {
-      0% { stroke-dashoffset: 0; }
-      100% { stroke-dashoffset: -2260; }
-    }
-    @keyframes glowDriftA {
-      0%, 100% { transform: translate(0px, 0px) scale(1); opacity: 0.6; }
-      50% { transform: translate(24px, 12px) scale(1.06); opacity: 0.92; }
-    }
-    @keyframes glowDriftB {
-      0%, 100% { transform: translate(0px, 0px) scale(1); opacity: 0.45; }
-      50% { transform: translate(-22px, -14px) scale(1.08); opacity: 0.8; }
-    }
-    @keyframes badgeFloat {
-      0%, 100% { transform: translateY(0px); }
-      50% { transform: translateY(-4px); }
-    }
-    @keyframes statusBlink {
+    @keyframes softGlow {
       0%, 100% { opacity: 0.45; }
-      50% { opacity: 1; }
+      50% { opacity: 0.78; }
     }
-    @keyframes scanFlow {
-      0% { stroke-dashoffset: 0; }
-      100% { stroke-dashoffset: -320; }
+    @keyframes gentleFloat {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-3px); }
     }
-    .caustic-a { animation: glowDriftA 7.5s ease-in-out infinite; transform-origin: 180px 90px; }
-    .caustic-b { animation: glowDriftB 9s ease-in-out infinite; transform-origin: 730px 230px; }
-    .rim-pulse { stroke-dasharray: 280 1980; animation: rimTravel 7.5s linear infinite; }
-    .badge-float { animation: badgeFloat 5s ease-in-out infinite; }
-    .dot-pulse { animation: statusBlink 2.2s ease-in-out infinite; }
-    .wave-line { stroke-dasharray: 140 180; animation: scanFlow 6.5s linear infinite; }
+    .glow { animation: softGlow 6s ease-in-out infinite; }
+    .emblem { animation: gentleFloat 5s ease-in-out infinite; }
   </style>
 
   <defs>
-    <radialGradient id="orbRed" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="rgba(229,46,46,0.28)"/>
-      <stop offset="60%" stop-color="rgba(229,46,46,0.06)"/>
+    <radialGradient id="warmGlow" cx="15%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="rgba(229,46,46,0.22)"/>
       <stop offset="100%" stop-color="rgba(11,13,16,0)"/>
     </radialGradient>
-    <radialGradient id="orbAmber" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="rgba(245,158,11,0.18)"/>
-      <stop offset="60%" stop-color="rgba(229,46,46,0.06)"/>
+    <radialGradient id="amberGlow" cx="88%" cy="35%" r="48%">
+      <stop offset="0%" stop-color="rgba(245,158,11,0.12)"/>
       <stop offset="100%" stop-color="rgba(11,13,16,0)"/>
     </radialGradient>
-    <linearGradient id="rimGrad" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#FFFFFF"/>
-      <stop offset="45%" stop-color="#E52E2E"/>
-      <stop offset="100%" stop-color="#F59E0B"/>
+    <linearGradient id="accentTop" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="rgba(229,46,46,0)"/>
+      <stop offset="35%" stop-color="#E52E2E"/>
+      <stop offset="65%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="rgba(245,158,11,0)"/>
     </linearGradient>
     <linearGradient id="markGrad" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#E52E2E"/>
       <stop offset="100%" stop-color="#B91C1C"/>
     </linearGradient>
-    <linearGradient id="waveGrad" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="rgba(229,46,46,0.12)"/>
-      <stop offset="50%" stop-color="rgba(255,255,255,0.42)"/>
-      <stop offset="100%" stop-color="rgba(245,158,11,0.18)"/>
-    </linearGradient>
-    <pattern id="gridPattern" width="28" height="28" patternUnits="userSpaceOnUse">
-      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="rgba(255,255,255,0.035)" stroke-width="1"/>
-    </pattern>
     <clipPath id="cardClip">
-      <rect x="20" y="20" width="860" height="270" rx="22"/>
+      <rect x="1" y="1" width="898" height="208" rx="21"/>
     </clipPath>
   </defs>
 
-  <!-- Carbon Canvas -->
-  <rect width="900" height="310" rx="26" fill="#0B0D10"/>
-  <rect width="900" height="310" rx="26" fill="url(#gridPattern)"/>
-
-  <!-- Clipped Glows & Signal Lines -->
+  <!-- Clean Dark Card -->
+  <rect width="900" height="210" rx="22" fill="#0B0D10"/>
   <g clip-path="url(#cardClip)">
-    <circle class="caustic-a" cx="185" cy="88" r="215" fill="url(#orbRed)"/>
-    <circle class="caustic-b" cx="735" cy="235" r="220" fill="url(#orbAmber)"/>
-    <path class="wave-line" d="M 20 204 Q 240 172, 450 202 T 880 192" stroke="url(#waveGrad)" stroke-width="1.4" fill="none"/>
-    <path class="wave-line" d="M 20 218 Q 260 246, 480 214 T 880 224" stroke="rgba(229,46,46,0.28)" stroke-width="1" fill="none"/>
+    <rect class="glow" width="900" height="210" fill="url(#warmGlow)"/>
+    <rect class="glow" width="900" height="210" fill="url(#amberGlow)"/>
   </g>
+  <rect x="1" y="1" width="898" height="208" rx="21" stroke="rgba(255,255,255,0.14)" stroke-width="1.2"/>
+  <line x1="120" y1="1.5" x2="780" y2="1.5" stroke="url(#accentTop)" stroke-width="2"/>
 
-  <!-- Main Frame -->
-  <rect x="20" y="20" width="860" height="270" rx="22" fill="rgba(18,21,26,0.78)" stroke="rgba(255,255,255,0.16)" stroke-width="1.2"/>
-  <rect class="rim-pulse" x="20" y="20" width="860" height="270" rx="22" stroke="url(#rimGrad)" stroke-width="1.8"/>
-
-  <!-- Top Bar -->
-  <g transform="translate(46, 38)">
-    <circle cx="0" cy="6" r="4.5" fill="#E52E2E"/>
-    <circle cx="16" cy="6" r="4.5" fill="rgba(245,158,11,0.75)"/>
-    <circle cx="32" cy="6" r="4.5" fill="rgba(255,255,255,0.28)"/>
-    <rect x="54" y="-4" width="114" height="20" rx="6" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.14)"/>
-    <text x="111" y="9.5" text-anchor="middle" fill="rgba(255,255,255,0.86)" font-family="'SF Mono', ui-monospace, monospace" font-size="10" font-weight="600">README.md</text>
-    <text x="182" y="9.5" fill="rgba(255,255,255,0.44)" font-family="'SF Mono', ui-monospace, monospace" font-size="10">~/oscc/.github</text>
-  </g>
-  <line x1="21" y1="62" x2="879" y2="62" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
-
-  <!-- Top-Right Status Pill -->
-  <g transform="translate(656, 30)">
-    <rect x="0" y="0" width="200" height="24" rx="12" fill="rgba(229,46,46,0.14)" stroke="rgba(229,46,46,0.48)" stroke-width="1"/>
-    <circle class="dot-pulse" cx="14" cy="12" r="3.4" fill="#E52E2E"/>
-    <text x="26" y="15.5" fill="#FEE2E2" font-family="'SF Mono', ui-monospace, monospace" font-size="10" font-weight="700" letter-spacing="0.6">BUILD IN PUBLIC // OSS</text>
-  </g>
-
-  <!-- OSCC Monogram Emblem -->
-  <g transform="translate(52, 88)">
-    <g class="badge-float">
-      <rect width="86" height="86" rx="18" fill="url(#markGrad)" stroke="rgba(255,255,255,0.3)" stroke-width="1.4"/>
-      <text x="43" y="47" text-anchor="middle" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="24" font-weight="900" letter-spacing="-0.8">&lt;/&gt;</text>
+  <!-- Simple Welcoming Emblem -->
+  <g transform="translate(64, 62)">
+    <g class="emblem">
+      <rect width="86" height="86" rx="22" fill="url(#markGrad)"/>
+      <text x="43" y="47" text-anchor="middle" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="25" font-weight="800">&lt;/&gt;</text>
       <text x="43" y="69" text-anchor="middle" fill="rgba(255,255,255,0.92)" font-family="'SF Mono', ui-monospace, monospace" font-size="11" font-weight="700" letter-spacing="2">OSCC</text>
     </g>
   </g>
 
-  <!-- Title & Subtitle -->
-  <text x="158" y="118" fill="#F4F4F0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="31" font-weight="800" letter-spacing="-0.7">Odisha Students Code Community</text>
-  <text x="158" y="148" fill="rgba(244,244,240,0.82)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="500">Students in Odisha building real software together — in public.</text>
-  <text x="158" y="172" fill="rgba(244,244,240,0.52)" font-family="'SF Mono', ui-monospace, monospace" font-size="11">Open &amp; Unfinished Repos · 100% Free · Beginner-First Open Source</text>
-
-  <!-- Right KPI Tile -->
-  <g transform="translate(700, 88)">
-    <rect width="156" height="86" rx="16" fill="rgba(255,255,255,0.04)" stroke="rgba(229,46,46,0.42)" stroke-width="1.1"/>
-    <text x="78" y="25" text-anchor="middle" fill="rgba(255,255,255,0.56)" font-family="'SF Mono', ui-monospace, monospace" font-size="9.5" font-weight="700" letter-spacing="1">OPEN TO ALL</text>
-    <text x="78" y="56" text-anchor="middle" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="26" font-weight="900">30</text>
-    <text x="78" y="74" text-anchor="middle" fill="#FCA5A5" font-family="'SF Mono', ui-monospace, monospace" font-size="9.5" font-weight="700" letter-spacing="0.6">DISTRICTS</text>
-  </g>
-
-  <!-- Bottom Pills -->
-  <g transform="translate(52, 224)">
-    <rect x="0" y="0" width="128" height="30" rx="8" fill="rgba(229,46,46,0.14)" stroke="rgba(229,46,46,0.42)"/>
-    <text x="64" y="19" text-anchor="middle" fill="#FCA5A5" font-family="'SF Mono', ui-monospace, monospace" font-size="10.5" font-weight="700">OPEN SOURCE</text>
-
-    <rect x="140" y="0" width="146" height="30" rx="8" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.18)"/>
-    <text x="213" y="19" text-anchor="middle" fill="#FFFFFF" font-family="'SF Mono', ui-monospace, monospace" font-size="10.5" font-weight="600">BUILD IN PUBLIC</text>
-
-    <rect x="298" y="0" width="152" height="30" rx="8" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.18)"/>
-    <text x="374" y="19" text-anchor="middle" fill="#FFFFFF" font-family="'SF Mono', ui-monospace, monospace" font-size="10.5" font-weight="600">UNFINISHED REPOS</text>
-
-    <rect x="462" y="0" width="132" height="30" rx="8" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.18)"/>
-    <text x="528" y="19" text-anchor="middle" fill="#FFFFFF" font-family="'SF Mono', ui-monospace, monospace" font-size="10.5" font-weight="600">HTML · JS · PY</text>
-
-    <rect x="606" y="0" width="102" height="30" rx="8" fill="rgba(245,158,11,0.12)" stroke="rgba(245,158,11,0.38)"/>
-    <text x="657" y="19" text-anchor="middle" fill="#FDE68A" font-family="'SF Mono', ui-monospace, monospace" font-size="10.5" font-weight="700">ISSUEOPS</text>
-
-    <rect x="720" y="0" width="84" height="30" rx="8" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.18)"/>
-    <text x="762" y="19" text-anchor="middle" fill="#FFFFFF" font-family="'SF Mono', ui-monospace, monospace" font-size="10.5" font-weight="600">ODISHA</text>
-  </g>
+  <!-- Clean, Uncluttered Welcome Copy -->
+  <text x="178" y="92" fill="#F4F4F0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="33" font-weight="800" letter-spacing="-0.6">Odisha Students Code Community</text>
+  <text x="178" y="126" fill="rgba(244,244,240,0.84)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="500">Welcome! Build real software together — in public.</text>
+  <text x="178" y="156" fill="rgba(244,244,240,0.52)" font-family="'SF Mono', ui-monospace, monospace" font-size="12">100% Free  ·  Open &amp; Unfinished Repos  ·  Beginner Friendly</text>
 </svg>

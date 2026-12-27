@@ -1,9 +1,5 @@
 <div align="center">
 
-![OSCC Visitors](https://count.getloli.com/@Odisha-Students-Code-Community?name=Odisha-Students-Code-Community&theme=nixietube-1&padding=7&offset=0&align=top&scale=1&pixelated=0&darkmode=auto)
-
-<br/>
-
 ![Odisha Students Code Community](./banner.svg)
 
 <br/>
@@ -16,6 +12,10 @@
 <br/>
 
 [About](#about-oscc) • [Principles](#how-we-build) • [Repositories](#open-source-catalog) • [How to Join](#how-to-join--contribute) • [Teams](#team-structure) • [Contributing & Security](#contributing--security)
+
+<br/>
+
+<img src="https://count.getloli.com/@Odisha-Students-Code-Community?theme=3d-num&darkmode=1" alt="OSCC Visitor Counter" />
 
 <br/>
 
